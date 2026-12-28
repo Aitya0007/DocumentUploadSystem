@@ -74,7 +74,7 @@ This project follows the MVC (Model-View-Controller) architecture.
 
 ## 👨‍💻 Developer
 
-**Jyotirmay Karemore**
+**Aditya Lambat**
 
 Java Full Stack Developer | MCA
 
